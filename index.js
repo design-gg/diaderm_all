@@ -3,7 +3,7 @@
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
 lib.ssMetadata = [
-		{name:"index_atlas_1", frames: [[0,495,250,392],[252,394,72,260],[252,656,72,260],[326,656,69,260],[326,394,70,260],[0,0,250,493],[252,0,220,392]]}
+		{name:"index_atlas_1", frames: [[252,394,72,260],[252,656,72,260],[398,656,69,260],[326,656,70,260],[326,394,72,260],[0,495,250,392],[0,0,250,493],[252,0,220,392]]}
 ];
 
 
@@ -27,51 +27,58 @@ lib.ssMetadata = [
 
 
 
-(lib.Растровоеизображение1 = function() {
+(lib.Растровоеизображение10 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(0);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение10 = function() {
+(lib.Растровоеизображение11 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(1);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение11 = function() {
+(lib.Растровоеизображение12 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(2);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение12 = function() {
+(lib.Растровоеизображение13 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(3);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение13 = function() {
+(lib.Растровоеизображение14 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(4);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение2 = function() {
+(lib.finger250 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(5);
 }).prototype = p = new cjs.Sprite();
 
 
 
-(lib.Растровоеизображение3 = function() {
+(lib.hand250 = function() {
 	this.initialize(ss["index_atlas_1"]);
 	this.gotoAndStop(6);
+}).prototype = p = new cjs.Sprite();
+
+
+
+(lib.leg220 = function() {
+	this.initialize(ss["index_atlas_1"]);
+	this.gotoAndStop(7);
 }).prototype = p = new cjs.Sprite();
 // helper functions:
 
@@ -1316,7 +1323,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Слой_1
-	this.instance = new lib.Растровоеизображение3();
+	this.instance = new lib.leg220();
 	this.instance.setTransform(-164,-293);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1338,7 +1345,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Слой_1
-	this.instance = new lib.Растровоеизображение2();
+	this.instance = new lib.hand250();
 	this.instance.setTransform(-183,-361);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1360,7 +1367,7 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Слой_1
-	this.instance = new lib.Растровоеизображение1();
+	this.instance = new lib.finger250();
 	this.instance.setTransform(-238,-374);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
@@ -1806,14 +1813,14 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Слой_1
-	this.instance = new lib.Растровоеизображение13();
+	this.instance = new lib.Растровоеизображение14();
 	this.instance.setTransform(-31,-110);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.с2, new cjs.Rectangle(-31,-110,70,260), null);
+}).prototype = getMCSymbolPrototype(lib.с2, new cjs.Rectangle(-31,-110,72,260), null);
 
 
 (lib.с1 = function(mode,startPosition,loop,reversed) {
